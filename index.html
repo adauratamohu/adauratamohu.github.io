@@ -1,0 +1,1285 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天天槽每天槽_脱口秀吐槽大会_民间段子与热评合集</title>
+<meta name="description" content="天天槽每天槽是一个聚集吐槽段子、脱口秀片段与热评的社区，收录每日槽点、专场回顾、段子档案和观众互怼实录，适合喜欢犀利表达与幽默评论的人。">
+<meta name="keywords" content="吐槽段子,脱口秀片段,热评合集,每日槽点,段子档案">
+<style>
+:root{
+  --bg:#0f1115;
+  --bg-soft:#151922;
+  --panel:#1a1f2b;
+  --panel-2:#212736;
+  --line:#2c3444;
+  --text:#e8ecf3;
+  --text-2:#a9b3c4;
+  --text-3:#78839a;
+  --accent:#ff5a3c;
+  --accent-2:#ffc93c;
+  --accent-3:#4fd1c5;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --maxw:1320px;
+  --stick-h:96px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgba(255,90,60,.12), transparent 60%),
+    radial-gradient(900px 500px at 0% 0%, rgba(79,209,197,.08), transparent 55%),
+    var(--bg);
+  color:var(--text);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:800}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px;border-radius:4px}
+
+/* ============ 吸顶区 ============ */
+.sticky-wrap{
+  position:sticky;top:0;z-index:60;
+}
+.announce{
+  background:linear-gradient(90deg,#ff5a3c,#ff8a3c 55%,#ffc93c);
+  color:#1a1006;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.2px;
+}
+.announce .inner{
+  max-width:var(--maxw);margin:0 auto;padding:7px 20px;
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+}
+.announce .dot{
+  width:8px;height:8px;border-radius:50%;background:#1a1006;flex:none;
+  animation:pulse 1.6s infinite;
+}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.announce a{border-bottom:1px dashed rgba(26,16,6,.5)}
+
+.header{
+  background:rgba(15,17,21,.92);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header .inner{
+  max-width:var(--maxw);margin:0 auto;padding:12px 20px;
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.logo-mark{width:40px;height:40px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.1}
+.brand-text b{font-size:19px;letter-spacing:.5px}
+.brand-text span{font-size:11px;color:var(--text-3);letter-spacing:2px}
+.nav{display:flex;gap:4px;flex-wrap:wrap;flex:1}
+.nav a{
+  font-size:14px;color:var(--text-2);padding:7px 11px;border-radius:var(--radius-sm);
+  transition:.18s;white-space:nowrap;
+}
+.nav a:hover{color:var(--text);background:var(--panel-2)}
+.head-actions{display:flex;gap:9px;align-items:center;flex:none}
+.search-box{
+  display:flex;align-items:center;gap:6px;
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:999px;padding:5px 6px 5px 13px;
+}
+.search-box input{
+  background:transparent;border:0;color:var(--text);font-size:13px;width:132px;outline:none;
+}
+.search-box input::placeholder{color:var(--text-3)}
+.search-box button{
+  background:var(--accent);border:0;color:#fff;font-size:12.5px;font-weight:700;
+  padding:6px 13px;border-radius:999px;cursor:pointer;
+}
+.btn-ghost{
+  border:1px solid var(--line);color:var(--text-2);font-size:13px;
+  padding:7px 14px;border-radius:999px;background:transparent;cursor:pointer;
+}
+.btn-ghost:hover{color:var(--text);border-color:var(--accent)}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line);
+  background:
+    radial-gradient(700px 380px at 78% 20%, rgba(255,90,60,.18), transparent 65%),
+    linear-gradient(180deg,#141822,#0f1115);
+}
+.hero .inner{
+  max-width:var(--maxw);margin:0 auto;padding:56px 20px 60px;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;font-weight:700;color:var(--accent-2);
+  border:1px solid rgba(255,201,60,.35);background:rgba(255,201,60,.08);
+  padding:5px 13px;border-radius:999px;margin-bottom:18px;
+}
+.hero h1{
+  font-size:clamp(38px,5.4vw,62px);
+  letter-spacing:1px;
+  background:linear-gradient(100deg,#fff 30%,#ffb199 70%,#ffc93c);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  margin-bottom:18px;
+}
+.hero-desc{
+  font-size:16px;color:var(--text-2);max-width:520px;margin-bottom:26px;
+}
+.hero-desc strong{color:var(--accent-3);font-weight:700}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+.btn-primary{
+  background:linear-gradient(100deg,var(--accent),#ff8a3c);
+  color:#fff;font-weight:800;font-size:15px;
+  padding:12px 26px;border-radius:999px;border:0;cursor:pointer;
+  box-shadow:0 8px 24px rgba(255,90,60,.32);
+}
+.btn-primary:hover{filter:brightness(1.08)}
+.btn-line{
+  border:1px solid var(--line);color:var(--text);
+  padding:12px 24px;border-radius:999px;font-size:15px;font-weight:600;
+  background:var(--panel);
+}
+.btn-line:hover{border-color:var(--accent-3);color:var(--accent-3)}
+.hero-stats{display:flex;gap:30px;flex-wrap:wrap}
+.hero-stats div b{display:block;font-size:22px;color:var(--accent-2);font-weight:800}
+.hero-stats div span{font-size:12.5px;color:var(--text-3)}
+
+.hero-visual{position:relative;min-height:340px}
+.bubble{
+  position:absolute;background:var(--panel);border:1px solid var(--line);
+  border-radius:16px;padding:13px 16px;font-size:13.5px;box-shadow:var(--shadow);
+  max-width:270px;
+}
+.bubble b{color:var(--accent-2);display:block;font-size:12px;margin-bottom:3px;font-weight:700}
+.bubble:nth-child(1){top:0;left:0;transform:rotate(-2.5deg);z-index:3}
+.bubble:nth-child(2){top:96px;right:0;transform:rotate(2deg);z-index:2;background:var(--panel-2)}
+.bubble:nth-child(3){bottom:48px;left:26px;transform:rotate(1.5deg);z-index:4}
+.bubble:nth-child(4){bottom:0;right:20px;transform:rotate(-1.8deg);z-index:1}
+.mic{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:110px;height:110px;opacity:.16;z-index:0;
+}
+
+/* ============ 布局 ============ */
+.layout{
+  max-width:var(--maxw);margin:0 auto;padding:38px 20px 70px;
+  display:grid;grid-template-columns:184px minmax(0,1fr) 264px;
+  gap:30px;align-items:start;
+}
+section[id]{scroll-margin-top:calc(var(--stick-h) + 14px)}
+
+.side-left,.side-right{position:sticky;top:calc(var(--stick-h) + 14px);align-self:start}
+.panel{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:16px;
+}
+.panel + .panel{margin-top:16px}
+.panel-title{
+  font-size:12px;letter-spacing:2px;color:var(--text-3);
+  font-weight:700;margin-bottom:12px;text-transform:uppercase;
+}
+.chan-list li + li{margin-top:2px}
+.chan-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:14px;color:var(--text-2);padding:7px 9px;border-radius:var(--radius-sm);
+  transition:.16s;
+}
+.chan-list a:hover{background:var(--panel-2);color:var(--text)}
+.chan-list em{
+  font-style:normal;font-size:11px;color:var(--text-3);
+  background:var(--bg-soft);padding:1px 7px;border-radius:999px;
+}
+.rank-list li{display:flex;gap:10px;font-size:13.5px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.rank-list li:last-child{border-bottom:0}
+.rank-list .no{
+  flex:none;width:20px;height:20px;border-radius:6px;display:grid;place-items:center;
+  font-size:11.5px;font-weight:800;background:var(--panel-2);color:var(--text-3);
+}
+.rank-list li:nth-child(1) .no{background:var(--accent);color:#fff}
+.rank-list li:nth-child(2) .no{background:var(--accent-2);color:#241a00}
+.rank-list li:nth-child(3) .no{background:var(--accent-3);color:#07231f}
+.rank-list a:hover{color:var(--accent-2)}
+.rank-list span{color:var(--text-3);font-size:11.5px;display:block}
+
+.main{min-width:0;display:flex;flex-direction:column;gap:34px}
+.block-head{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:14px;
+  margin-bottom:16px;flex-wrap:wrap;
+}
+.block-head h2{font-size:22px;letter-spacing:.3px}
+.block-head h2::before{
+  content:"";display:inline-block;width:5px;height:20px;border-radius:3px;
+  background:linear-gradient(var(--accent),var(--accent-2));
+  margin-right:10px;vertical-align:-3px;
+}
+.block-head p{font-size:13px;color:var(--text-3)}
+.more-link{font-size:13px;color:var(--accent-3);font-weight:600;white-space:nowrap}
+.more-link:hover{text-decoration:underline}
+
+/* 概览 */
+.overview{
+  background:linear-gradient(135deg,var(--panel),#1c2230);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 28px;font-size:15px;color:var(--text-2);
+}
+.overview h2{font-size:20px;color:var(--text);margin-bottom:14px}
+.overview p + p{margin-top:12px}
+.overview strong{color:var(--accent-2);font-weight:700}
+
+/* 卡片网格 */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.2s;
+}
+.card:hover{transform:translateY(-3px);border-color:#3a4558;box-shadow:var(--shadow)}
+.card-cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card-cover img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.card:hover .card-cover img{transform:scale(1.05)}
+.card-badge{
+  position:absolute;top:10px;left:10px;font-size:11px;font-weight:800;
+  background:rgba(15,17,21,.82);color:var(--accent-2);
+  padding:3px 9px;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:14px 15px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:15.5px;line-height:1.45}
+.card-body h3:hover{color:var(--accent-2)}
+.card-body .desc{font-size:13px;color:var(--text-2);flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{
+  font-size:11px;color:var(--text-2);background:var(--panel-2);
+  border:1px solid var(--line);padding:2px 8px;border-radius:999px;
+}
+.tag.hot{color:var(--accent);border-color:rgba(255,90,60,.4);background:rgba(255,90,60,.1)}
+.card-meta{
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:11.5px;color:var(--text-3);border-top:1px dashed var(--line);padding-top:9px;
+}
+.card-meta b{color:var(--accent-2);font-weight:700}
+
+/* 动态列表 */
+.feed{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.feed li{
+  display:flex;gap:14px;align-items:flex-start;
+  padding:13px 18px;border-bottom:1px solid var(--line);font-size:14px;
+}
+.feed li:last-child{border-bottom:0}
+.feed li:hover{background:var(--panel-2)}
+.feed time{flex:none;font-size:12px;color:var(--text-3);width:58px;padding-top:2px;font-variant-numeric:tabular-nums}
+.feed .txt b{color:var(--text);font-weight:700}
+.feed .txt span{color:var(--text-2);font-size:13px;display:block}
+.feed .pill{
+  flex:none;margin-left:auto;font-size:11px;font-weight:700;
+  color:var(--accent-3);border:1px solid rgba(79,209,197,.35);
+  background:rgba(79,209,197,.08);padding:2px 9px;border-radius:999px;
+}
+.feed .pill.new{color:var(--accent);border-color:rgba(255,90,60,.4);background:rgba(255,90,60,.1)}
+
+/* 分类 */
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px 14px 13px;transition:.18s;
+}
+.cat:hover{border-color:var(--accent-3);background:var(--panel-2)}
+.cat b{display:block;font-size:14.5px;margin-bottom:3px}
+.cat span{font-size:11.5px;color:var(--text-3)}
+
+/* 深度解析 */
+.deep{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px 30px;
+}
+.deep h2{font-size:21px;margin-bottom:16px}
+.deep h3{font-size:16px;margin:22px 0 9px;color:var(--accent-2)}
+.deep h3:first-of-type{margin-top:0}
+.deep p{font-size:14.5px;color:var(--text-2);margin-bottom:10px}
+.deep ul{display:flex;flex-direction:column;gap:7px;margin:10px 0 4px}
+.deep ul li{
+  font-size:14px;color:var(--text-2);padding-left:20px;position:relative;
+}
+.deep ul li::before{
+  content:"";position:absolute;left:4px;top:11px;width:6px;height:6px;
+  border-radius:2px;background:var(--accent-3);transform:rotate(45deg);
+}
+.deep ul li b{color:var(--text)}
+
+/* 体验指南 步骤 */
+.steps{display:grid;gap:14px}
+.step{
+  display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;
+}
+.step .n{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  font-size:18px;font-weight:800;color:#1a1006;
+  background:linear-gradient(135deg,var(--accent-2),#ff9d3c);
+}
+.step h3{font-size:15.5px;margin-bottom:5px}
+.step p{font-size:13.5px;color:var(--text-2)}
+
+/* 对照面板 */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cmp{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;
+}
+.cmp.a{border-top:3px solid var(--accent)}
+.cmp.b{border-top:3px solid var(--accent-3)}
+.cmp h3{font-size:15.5px;margin-bottom:4px}
+.cmp .sub{font-size:12px;color:var(--text-3);margin-bottom:12px}
+.cmp dl{display:grid;grid-template-columns:74px 1fr;gap:8px 10px;font-size:13px}
+.cmp dt{color:var(--text-3)}
+.cmp dd{margin:0;color:var(--text-2)}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:10px}
+details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:0 18px;transition:.18s;
+}
+details[open]{border-color:#3a4558;background:var(--panel-2)}
+summary{
+  cursor:pointer;list-style:none;padding:15px 0;font-size:14.5px;font-weight:700;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";font-size:19px;color:var(--accent-2);font-weight:400;line-height:1;flex:none;
+}
+details[open] summary::after{content:"−"}
+details p{font-size:13.5px;color:var(--text-2);padding:0 0 16px}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px 16px;font-size:13.5px;color:var(--text-2);
+}
+.cmt .who{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:12px;font-weight:800;color:#0f1115;
+}
+.cmt .who b{font-size:13px;color:var(--text)}
+.cmt .who span{font-size:11px;color:var(--text-3);margin-left:auto}
+.cmt p{line-height:1.62}
+.cmt p b{color:var(--accent-2);font-weight:700}
+
+/* 资讯 */
+.news{display:grid;gap:12px}
+.news-item{
+  display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.18s;
+}
+.news-item:hover{border-color:#3a4558}
+.news-item img{width:132px;height:100%;object-fit:cover;min-height:96px}
+.news-body{padding:13px 16px 13px 0}
+.news-body h3{font-size:14.5px;margin-bottom:4px}
+.news-body h3:hover{color:var(--accent-2)}
+.news-body time{font-size:11.5px;color:var(--text-3);display:block;margin-bottom:4px}
+.news-body p{font-size:13px;color:var(--text-2)}
+
+/* 相关推荐 标签索引 */
+.rel-tags{display:flex;flex-wrap:wrap;gap:9px}
+.rel-tags a{
+  font-size:13px;color:var(--text-2);background:var(--panel);
+  border:1px solid var(--line);padding:8px 15px;border-radius:999px;transition:.18s;
+}
+.rel-tags a:hover{color:#0f1115;background:var(--accent-2);border-color:var(--accent-2);font-weight:700}
+.rel-tags a b{color:var(--accent);font-weight:700;margin-left:5px;font-size:11px}
+.rel-tags a:hover b{color:#0f1115}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:24px}
+.timeline::before{
+  content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(var(--accent),var(--accent-3),transparent);
+}
+.tl{position:relative;padding:0 0 18px 4px}
+.tl:last-child{padding-bottom:0}
+.tl::before{
+  content:"";position:absolute;left:-22px;top:7px;width:10px;height:10px;border-radius:50%;
+  background:var(--panel);border:2px solid var(--accent);
+}
+.tl time{font-size:11.5px;color:var(--accent-3);font-weight:700;letter-spacing:.5px}
+.tl h3{font-size:14.5px;margin:2px 0 3px}
+.tl p{font-size:13px;color:var(--text-2)}
+
+/* 页尾 */
+.footer{
+  border-top:1px solid var(--line);
+  background:linear-gradient(180deg,#13161e,#0c0e13);
+  padding:44px 20px 26px;
+}
+.footer .inner{max-width:var(--maxw);margin:0 auto}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.foot-brand p{font-size:13px;color:var(--text-3);margin-top:12px;max-width:300px;line-height:1.75}
+.foot-col h4{font-size:13px;color:var(--text);margin-bottom:12px;letter-spacing:.5px}
+.foot-col li + li{margin-top:8px}
+.foot-col a{font-size:13px;color:var(--text-3)}
+.foot-col a:hover{color:var(--accent-2)}
+.foot-bottom{
+  margin-top:34px;padding-top:18px;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:12px;color:var(--text-3);
+}
+.notice{
+  margin-top:22px;font-size:12px;color:var(--text-3);line-height:1.8;
+  background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px 16px;
+}
+
+/* 搜索反馈 */
+.no-result{
+  display:none;background:var(--panel);border:1px dashed var(--line);
+  border-radius:var(--radius);padding:26px;text-align:center;color:var(--text-2);font-size:14px;
+}
+.no-result.show{display:block}
+.hide{display:none !important}
+
+/* 响应式 */
+@media (max-width:1180px){
+  .layout{grid-template-columns:168px minmax(0,1fr);}
+  .side-right{position:static;grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .side-right .panel + .panel{margin-top:0}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:1024px){
+  :root{--stick-h:120px}
+  .hero .inner{grid-template-columns:1fr;gap:34px}
+  .hero-visual{min-height:300px;max-width:520px}
+  .nav{order:3;flex-basis:100%}
+  .header .inner{flex-wrap:wrap;gap:12px}
+  .search-box input{width:110px}
+}
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr;padding-top:26px;gap:26px}
+  .side-left{position:static;order:2}
+  .main{order:1}
+  .side-left .panel{margin-top:0}
+  .chan-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .comments{grid-template-columns:1fr}
+  .compare{grid-template-columns:1fr}
+}
+@media (max-width:740px){
+  :root{--stick-h:132px}
+  .header .inner{padding:10px 14px;gap:10px}
+  .brand-text b{font-size:17px}
+  .nav{gap:2px;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px}
+  .nav a{font-size:13px;padding:6px 9px}
+  .head-actions{width:100%}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+  .hero .inner{padding:34px 14px 40px}
+  .hero-desc{font-size:14.5px}
+  .hero-stats{gap:20px}
+  .hero-visual{min-height:270px}
+  .bubble{max-width:210px;font-size:12.5px;padding:11px 13px}
+  .bubble:nth-child(2){top:78px}
+  .bubble:nth-child(3){bottom:38px;left:8px}
+  .bubble:nth-child(4){bottom:0;right:0}
+  .layout{padding:22px 14px 52px}
+  .cards{grid-template-columns:1fr}
+  .cats{grid-template-columns:1fr 1fr}
+  .side-right{grid-template-columns:1fr}
+  .overview,.deep{padding:20px 18px}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{width:100%;height:150px}
+  .news-body{padding:12px 16px 16px}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:24px}
+  .announce .inner{padding:7px 14px;font-size:12px}
+  .block-head h2{font-size:19px}
+}
+@media (max-width:420px){
+  .cats{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-wrap">
+  <div class="announce">
+    <div class="inner">
+      <span class="dot" aria-hidden="true"></span>
+      <span>本周新增 14 条段子档案 ·「年度槽点大盘点」专场今晚 20:00 开播</span>
+      <a href="#latest">查看更新</a>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="inner">
+      <a class="brand" href="#top" aria-label="天天槽每天槽首页">
+        <svg class="logo-mark" viewBox="0 0 48 48" role="img" aria-label="天天槽每天槽标志">
+          <defs>
+            <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ff5a3c"/>
+              <stop offset="1" stop-color="#ffc93c"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="44" height="44" rx="13" fill="url(#lg1)"/>
+          <path d="M13 17h22M13 24h14M13 31h18" stroke="#1a1006" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="35" cy="24" r="4.4" fill="#1a1006"/>
+          <circle cx="35" cy="24" r="1.8" fill="#ffc93c"/>
+        </svg>
+        <span class="brand-text">
+          <b>天天槽每天槽</b>
+          <span>每日吐槽社区</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="主题导航">
+        <a href="#overview">领域概览</a>
+        <a href="#picks">精选段子</a>
+        <a href="#latest">最新更新</a>
+        <a href="#cats">分类入口</a>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">体验指南</a>
+        <a href="#faq">常见问答</a>
+        <a href="#comments">观众评论</a>
+        <a href="#news">相关资讯</a>
+      </nav>
+
+      <div class="head-actions">
+        <div class="search-box">
+          <input id="q" type="search" placeholder="搜段子 / 专场 / 热评" aria-label="站内搜索">
+          <button type="button" id="qBtn">查找</button>
+        </div>
+        <button class="btn-ghost" type="button" onclick="document.getElementById('picks').scrollIntoView()">今日槽点</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="inner">
+      <div>
+        <span class="hero-tag">🔥 每日 20:00 更新 · 第 1186 期</span>
+        <h1 id="hero-title">天天槽每天槽</h1>
+        <p class="hero-desc">
+          一个把生活里那些说不出口的憋屈，拆成段子讲出来的地方。收录<strong>脱口秀专场片段</strong>、<strong>热评互怼实录</strong>、<strong>每日槽点档案</strong>与观众投稿的民间笑话，按类型、时长与犀利度归档，方便你按心情挑选。
+        </p>
+        <div class="hero-cta">
+          <a class="btn-primary" href="#picks">看今日精选段子</a>
+          <a class="btn-line" href="#deep">读吐槽类型解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>4,280+</b><span>段子档案</span></div>
+          <div><b>312</b><span>专场片段</span></div>
+          <div><b>96万</b><span>条观众热评</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <svg class="mic" viewBox="0 0 100 100"><path d="M50 8a16 16 0 0 1 16 16v22a16 16 0 0 1-32 0V24A16 16 0 0 1 50 8Z" fill="#ff5a3c"/><path d="M22 46a28 28 0 0 0 56 0" stroke="#ffc93c" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M50 74v14M36 92h28" stroke="#4fd1c5" stroke-width="7" stroke-linecap="round"/></svg>
+        <div class="bubble"><b>地铁通勤篇</b>“让座让出了职场PUA的味道”</div>
+        <div class="bubble"><b>相亲实录</b>“他说他喜欢简单的女孩，简单到不用思考”</div>
+        <div class="bubble"><b>老板语录</b>“公司就是你的家——所以加班不用报备”</div>
+        <div class="bubble"><b>热评第一</b>“建议把这段话刻在工位上”</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="layout">
+
+    <!-- 左频道栏 -->
+    <aside class="side-left">
+      <div class="panel">
+        <div class="panel-title">频道索引</div>
+        <ul class="chan-list">
+          <li><a href="#overview">领域概览</a></li>
+          <li><a href="#picks">精选段子 <em>12</em></a></li>
+          <li><a href="#latest">最新更新 <em>10</em></a></li>
+          <li><a href="#cats">分类入口 <em>8</em></a></li>
+          <li><a href="#deep">深度解析</a></li>
+          <li><a href="#guide">体验指南</a></li>
+          <li><a href="#compare">类型对照</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#comments">观众评论</a></li>
+          <li><a href="#news">相关资讯</a></li>
+          <li><a href="#related">延伸方向</a></li>
+          <li><a href="#timeline">段子时间线</a></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <div class="panel-title">投稿通道</div>
+        <p style="font-size:13px;color:var(--text-2);line-height:1.7">
+          把你今天最想吐槽的一件事写下来，48 小时内会有编辑回复是否采用。被选中的投稿会进入「民间段子」档案。
+        </p>
+        <a class="more-link" href="#comments" style="display:inline-block;margin-top:10px">看别人怎么投 →</a>
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <div class="main">
+
+      <!-- 1 领域概览 -->
+      <section id="overview" class="overview">
+        <h2>吐槽这门手艺，到底在讲什么</h2>
+        <p>
+          “吐槽”两个字，在中文互联网里早就不是简单的抱怨。它更接近一种<strong>把荒诞现实重新剪辑</strong>的表达方式：把办公室里那句“我们是家人”拎出来，配上加班到十一点的时间戳，笑点就成立了。今天在天天槽每天槽里流通的内容，大致分成几条主线——舞台脱口秀的专场片段、短视频里的三十秒爆点、评论区里的即兴互怼、以及被整理成档案的日常槽点。
+        </p>
+        <p>
+          舞台派讲究结构，铺垫、翻转、收尾缺一不可，一个成熟段子往往要打磨两三周；短视频派追求前三秒抓人，靠一个精准比喻就能爆；评论派最野生，一条神评能把整条视频的讨论方向带跑。三类内容互相喂养：舞台上的梗被剪成短视频，短视频的高赞评论又回流成下一场专场的素材。
+        </p>
+        <p>
+          当前值得关注的方向有<strong>职场观察类</strong>（以具体岗位为切口）、<strong>家庭关系类</strong>（代际冲突、相亲现场）和<strong>城市生活类</strong>（通勤、租房、外卖）。选择看哪一类，取决于你今天想笑完就忘，还是想笑完再骂一句“太真实了”。
+        </p>
+      </section>
+
+      <!-- 2 精选内容推荐 -->
+      <section id="picks" aria-labelledby="picks-h">
+        <div class="block-head">
+          <div>
+            <h2 id="picks-h">精选段子档案</h2>
+            <p>今日可消费的 12 条具体条目，按犀利度与完成度挑选</p>
+          </div>
+          <a class="more-link" href="#latest">全部更新 →</a>
+        </div>
+
+        <div class="cards" id="cardGrid">
+
+          <article class="card" data-name="地铁通勤篇 让座让出职场PUA">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/tucaoditie18/400/300" width="400" height="300" loading="lazy" alt="地铁通勤篇段子封面">
+              <span class="card-badge">舞台片段</span>
+            </div>
+            <div class="card-body">
+              <h3>地铁通勤篇：让座让出职场PUA</h3>
+              <p class="desc">把早高峰让座这件小事，一路推演到领导口中的“团队意识”，最后反转成“站着的人才有话语权”。结构完整，适合通勤时听。</p>
+              <div class="tags"><span class="tag hot">职场</span><span class="tag">城市生活</span><span class="tag">8分钟</span></div>
+              <div class="card-meta"><span>热度 9.6</span><b>★★★★★</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-name="相亲实录 简单女孩">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/tucaoxiangqin22/400/300" width="400" height="300" loading="lazy" alt="相亲实录段子封面">
+              <span class="card-badge">短视频</span>
+            </div>
+            <div class="card-body">
+              <h3>相亲实录：他说他喜欢简单的女孩</h3>
+              <p class="desc">从“简单”这个词的多义性切入，逐层拆解对方的真实诉求。三十秒内完成三次翻转，评论区已经吵到第三页。</p>
+              <div class="tags"><span class="tag hot">家庭关系</span><span class="tag">相亲</span><span class="tag">30秒</span></div>
+              <div class="card-meta"><span>热度 9.2</span><b>★★★★☆</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-name="老板语录 公司就是你的家">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/tucaolaoban31/400/300" width="400" height="300" loading="lazy" alt="老板语录段子封面">
+              <span class="card-badge">专场回顾</span>
+            </div>
+            <div class="card-body">
+              <h3>老板语录：公司就是你的家</h3>
+              <p class="desc">把八句真实听到过的职场金句串成一条线，每句都配一个反例，最后用“那我交房租吗”收尾。适合团建前夜观看。</p>
+              <div class="tags"><span class="tag hot">职场</span><span class="tag">金句</span><span class="tag">12分钟</span></div>
+              <div class="card-meta"><span>热度 9.8</span><b>★★★★★</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-name="租房奇遇 中介的嘴">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/tucaozufang44/400/300" width="400" height="300" loading="lazy" alt="租房奇遇段子封面">
+              <span class="card-badge">民间段子</span>
+            </div>
+            <div class="card-body">
+              <h3>租房奇遇：中介的嘴，骗人的鬼</h3>
+              <p class="desc">“步行五分钟”其实是地铁五分钟，房子“采光好”是因为没有墙。逐句翻译中介话术，附一份可保存的看房对照表。</p>
+              <div class="tags"><span class="tag">租房</span><span class="tag">城市生活</span><span class="tag">实用</span></div>
+              <div class="card-meta"><span>热度 8.9</span><b>★★★★☆</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-name="家庭群观察 转发养生文">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/tucaofamily57/400/300" width="400" height="300" loading="lazy" alt="家庭群观察段子封面">
+              <span class="card-badge">舞台片段</span>
+            </div>
+            <div class="card-body">
+              <h3>家庭群观察：转发养生文的那位</h3>
+              <p class="desc">从一条“早上空腹喝油”的转发讲起，还原三代人在群里的攻防。笑点密集但不刻薄，很多观众说看完给爸妈打了电话。</p>
+              <div class="tags"><span class="tag">代际</span><span class="tag">家庭关系</span><span class="tag">10分钟</span></div>
+              <div class="card-meta"><span>热度 9.1</span><b>★★★★★</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-name="外卖备注 多放香菜谢谢">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/tucaowaimai63/400/300" width="400" height="300" loading="lazy" alt="外卖备注段子封面">
+              <span class="card-badge">短视频</span>
+            </div>
+            <div class="card-body">
+              <h3>外卖备注：多放香菜谢谢</h3>
+              <p class="desc">一条备注引发的连锁反应，从商家回复到骑手留言，最后演变成一场陌生人之间的温柔。属于“笑中带暖”的类型。</p>
+              <div class="tags"><span class="tag">城市生活</span><span class="tag">温情</span><span class="tag">45秒</span></div>
+              <div class="card-meta"><span>热度 8.7</span><b>★★★★☆</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-name="健身房观察 教练的第七句话">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/tucaogym71/400/300" width="400" height="300" loading="lazy" alt="健身房观察段子封面">
+              <span class="card-badge">民间段子</span>
+            </div>
+            <div class="card-body">
+              <h3>健身房观察：教练的第七句话</h3>
+              <p class="desc">把私教推销话术按出现顺序编号，第六句开始必谈“体态”，第七句必提“再续十节”。看过的都说太熟悉了。</p>
+              <div class="tags"><span class="tag hot">观察</span><span class="tag">健身</span><span class="tag">6分钟</span></div>
+              <div class="card-meta"><span>热度 8.8</span><b>★★★★☆</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-name="年会节目 被迫营业的合唱">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/tucaonianhui85/400/300" width="400" height="300" loading="lazy" alt="年会节目段子封面">
+              <span class="card-badge">专场回顾</span>
+            </div>
+            <div class="card-body">
+              <h3>年会节目：被迫营业的合唱</h3>
+              <p class="desc">从报名表被代填开始，讲到彩排时音响故障、正式演出时领导上台抢麦。每个环节都有观众在弹幕里说“我们公司也是”。</p>
+              <div class="tags"><span class="tag">职场</span><span class="tag">年会</span><span class="tag">15分钟</span></div>
+              <div class="card-meta"><span>热度 9.0</span><b>★★★★☆</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-name="家长会实录 别人家的孩子">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/tucaojiazhang92/400/300" width="400" height="300" loading="lazy" alt="家长会实录段子封面">
+              <span class="card-badge">舞台片段</span>
+            </div>
+            <div class="card-body">
+              <h3>家长会实录：别人家的孩子</h3>
+              <p class="desc">用一场家长会的座位表做线索，把“别人家的孩子”拆成六种具体人设。结尾没有煽情，但安静了很久。</p>
+              <div class="tags"><span class="tag">教育</span><span class="tag">代际</span><span class="tag">11分钟</span></div>
+              <div class="card-meta"><span>热度 8.6</span><b>★★★★☆</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-name="电梯社交 三层的沉默">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/tucaodianti108/400/300" width="400" height="300" loading="lazy" alt="电梯社交段子封面">
+              <span class="card-badge">短视频</span>
+            </div>
+            <div class="card-body">
+              <h3>电梯社交：三层的沉默</h3>
+              <p class="desc">和领导同乘电梯的三层楼，能发生多少心理活动？全程无台词，靠表情和镜头完成叙事，被称为“社恐纪录片”。</p>
+              <div class="tags"><span class="tag">职场</span><span class="tag">社恐</span><span class="tag">90秒</span></div>
+              <div class="card-meta"><span>热度 9.3</span><b>★★★★★</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-name="快递驿站 取件码人生">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/tucaokuaidi115/400/300" width="400" height="300" loading="lazy" alt="快递驿站段子封面">
+              <span class="card-badge">民间段子</span>
+            </div>
+            <div class="card-body">
+              <h3>快递驿站：取件码人生</h3>
+              <p class="desc">把取件码念成人生阶段编号，从“1-2-3-4”念到“四十岁还在排队”。文字游戏玩得漂亮，适合喜欢语言类梗的人。</p>
+              <div class="tags"><span class="tag">语言梗</span><span class="tag">城市生活</span><span class="tag">5分钟</span></div>
+              <div class="card-meta"><span>热度 8.5</span><b>★★★★☆</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-name="年度槽点 大盘点 2026">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/tucaoniandu126/400/300" width="400" height="300" loading="lazy" alt="年度槽点大盘点封面">
+              <span class="card-badge">特别企划</span>
+            </div>
+            <div class="card-body">
+              <h3>年度槽点大盘点 2026 版</h3>
+              <p class="desc">十二个月各挑一条最具代表性的公共槽点，按时间顺序重讲，并附上当时的评论区原话。今晚八点直播版会加现场互动。</p>
+              <div class="tags"><span class="tag hot">盘点</span><span class="tag">直播</span><span class="tag">60分钟</span></div>
+              <div class="card-meta"><span>热度 9.9</span><b>★★★★★</b></div>
+            </div>
+          </article>
+
+        </div>
+        <div class="no-result" id="noResult">没有找到匹配的段子，换个关键词试试，比如「职场」「相亲」「租房」。</div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section id="latest" aria-labelledby="latest-h">
+        <div class="block-head">
+          <div>
+            <h2 id="latest-h">最新更新与开播动态</h2>
+            <p>按时间倒序，含新上线片段、直播预告与档案解封</p>
+          </div>
+        </div>
+        <ul class="feed">
+          <li><time>20:00</time><div class="txt"><b>年度槽点大盘点 2026</b><span>直播专场开启，现场抽取观众投稿现场改编</span></div><span class="pill new">直播中</span></li>
+          <li><time>18:40</time><div class="txt"><b>电梯社交：三层的沉默</b><span>短视频版上线，追加 30 秒未播花絮</span></div><span class="pill">新上线</span></li>
+          <li><time>16:15</time><div class="txt"><b>民间段子档案第 47 批</b><span>解封 14 条观众投稿，其中 3 条来自外卖骑手</span></div><span class="pill new">档案</span></li>
+          <li><time>14:02</time><div class="txt"><b>健身房观察：教练的第七句话</b><span>评论区新增热评 320 条，已整理成番外文字版</span></div><span class="pill">热评</span></li>
+          <li><time>12:30</time><div class="txt"><b>老板语录：公司就是你的家</b><span>完整版专场音频上架，时长 12 分钟</span></div><span class="pill">上架</span></li>
+          <li><time>11:08</time><div class="txt"><b>相亲实录：他说他喜欢简单的女孩</b><span>播放量突破 200 万，进入本周榜单前三</span></div><span class="pill">榜单</span></li>
+          <li><time>09:45</time><div class="txt"><b>地铁通勤篇</b><span>字幕重新校对，修正三处方言用词</span></div><span class="pill">修订</span></li>
+          <li><time>08:20</time><div class="txt"><b>租房奇遇：中介的嘴</b><span>附赠的看房对照表更新至 2026 冬季版</span></div><span class="pill">更新</span></li>
+          <li><time>昨日</time><div class="txt"><b>家长会实录：别人家的孩子</b><span>开放二创授权，已有 6 位创作者提交改编版本</span></div><span class="pill">授权</span></li>
+          <li><time>昨日</time><div class="txt"><b>快递驿站：取件码人生</b><span>新增普通话与方言双版本音轨</span></div><span class="pill">音轨</span></li>
+        </ul>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section id="cats" aria-labelledby="cats-h">
+        <div class="block-head">
+          <div>
+            <h2 id="cats-h">按类型找段子</h2>
+            <p>八个具体类别，对应你此刻想吐槽的事</p>
+          </div>
+        </div>
+        <div class="cats">
+          <a class="cat" href="#picks"><b>职场吐槽</b><span>老板语录 · 年会 · 加班</span></a>
+          <a class="cat" href="#picks"><b>家庭关系</b><span>代际冲突 · 相亲 · 家长会</span></a>
+          <a class="cat" href="#picks"><b>城市生活</b><span>通勤 · 租房 · 外卖</span></a>
+          <a class="cat" href="#picks"><b>舞台专场</b><span>完整片段 · 长结构段子</span></a>
+          <a class="cat" href="#picks"><b>短视频爆点</b><span>30 秒内 · 单点翻转</span></a>
+          <a class="cat" href="#comments"><b>热评互怼</b><span>神评 · 评论区实录</span></a>
+          <a class="cat" href="#latest"><b>民间投稿</b><span>观众原创 · 编辑精选</span></a>
+          <a class="cat" href="#news"><b>行业动态</b><span>专场 · 榜单 · 授权</span></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section id="deep" class="deep">
+        <h2>三类吐槽内容的差异在哪</h2>
+        <p>
+          同样是让人发笑，舞台片段、短视频和评论区互怼，其实遵循三套完全不同的逻辑。搞清楚它们的差别，能省下不少“点进去发现不好笑”的时间。
+        </p>
+
+        <h3>舞台片段：靠结构吃饭</h3>
+        <p>
+          一个完整的舞台段子通常有明确的铺垫和翻转。铺垫越长，翻转的落差越大，但也越考验观众的耐心。像《地铁通勤篇》用前两分钟建立“让座是美德”的共识，再用一分钟把它彻底拧断，落差感来自共识被打破的瞬间。
+        </p>
+        <ul>
+          <li><b>优点：</b>信息密度高，笑完还有回味，适合完整观看</li>
+          <li><b>门槛：</b>需要连续注意力，碎片时间看容易错过铺垫</li>
+          <li><b>判断标准：</b>翻转是否必然、是否只靠一个梗撑全场</li>
+        </ul>
+
+        <h3>短视频：前三秒定生死</h3>
+        <p>
+          短视频没有铺垫的空间，通常直接用一句冲突性台词或一个荒诞画面开场。《相亲实录》第一句就是“他说他喜欢简单的女孩”，观众立刻知道要发生什么，接下来只需要看它怎么翻。节奏快，但同质化也严重。
+        </p>
+        <ul>
+          <li><b>优点：</b>随时可看，单点爆发力强，适合分享</li>
+          <li><b>门槛：</b>低，但容易看完就忘</li>
+          <li><b>判断标准：</b>梗是否新鲜、有没有超出预期的第二层</li>
+        </ul>
+
+        <h3>评论区互怼：野生的集体创作</h3>
+        <p>
+          一条视频的价值，有时候不在视频本身，而在评论区。神评往往比原内容更精准，因为它省掉了所有铺垫，直接给出结论。缺点是质量极不稳定，同一条视频下的评论可能天差地别。
+        </p>
+        <ul>
+          <li><b>优点：</b>真实、即时，能看到普通人的语言智慧</li>
+          <li><b>门槛：</b>需要自己筛选，没有统一标准</li>
+          <li><b>判断标准：</b>是否提出了原内容没想到的角度</li>
+        </ul>
+      </section>
+
+      <!-- 6 体验指南 -->
+      <section id="guide" aria-labelledby="guide-h">
+        <div class="block-head">
+          <div>
+            <h2 id="guide-h">怎么挑一条值得花时间的段子</h2>
+            <p>按心情、时长和犀利度三步筛选</p>
+          </div>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="n">1</div>
+            <div>
+              <h3>先确定你现在的状态</h3>
+              <p>想笑完就睡，选短视频；想边笑边想，选舞台片段；只想看别人怎么骂，直接进评论区。状态决定类型，比看评分更有效。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="n">2</div>
+            <div>
+              <h3>看它吐槽的对象是否具体</h3>
+              <p>“生活太难了”这种表达很难好笑，因为它没有指向。反过来说，“中介说步行五分钟，其实是地铁五分钟”就具体得多。越具体的槽点，越容易引发共鸣。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="n">3</div>
+            <div>
+              <h3>比较同类条目的第二层</h3>
+              <p>同样是吐槽健身房，有的只停在“教练推销”，有的会继续追问“为什么我们愿意为不存在的体态焦虑付费”。第二层决定这条段子能不能被记住。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="n">4</div>
+            <div>
+              <h3>用评论验证你的判断</h3>
+              <p>看完先别急着下结论，翻两页评论。如果高赞评论都在补充新角度，说明这条内容有延展性；如果全是“哈哈哈”，那它大概率只是一次性消费品。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 对照面板 -->
+      <section id="compare" aria-labelledby="compare-h">
+        <div class="block-head">
+          <div>
+            <h2 id="compare-h">职场吐槽 vs 家庭吐槽：两套笑点结构</h2>
+            <p>同是吐槽，攻击对象和收尾方式完全不同</p>
+          </div>
+        </div>
+        <div class="compare">
+          <div class="cmp a">
+            <h3>职场吐槽</h3>
+            <p class="sub">代表条目：老板语录、年会节目</p>
+            <dl>
+              <dt>攻击对象</dt><dd>制度与话术，不针对具体个人</dd>
+              <dt>常用手法</dt><dd>把口号翻译成实际含义</dd>
+              <dt>典型收尾</dt><dd>自嘲式认输，观众会心一笑</dd>
+              <dt>风险点</dt><dd>容易变成纯粹发泄，缺少翻转</dd>
+              <dt>适合场景</dt><dd>周一早晨、加班后</dd>
+            </dl>
+          </div>
+          <div class="cmp b">
+            <h3>家庭吐槽</h3>
+            <p class="sub">代表条目：家庭群观察、家长会实录</p>
+            <dl>
+              <dt>攻击对象</dt><dd>亲密关系中的错位期待</dd>
+              <dt>常用手法</dt><dd>还原真实对话，靠细节取胜</dd>
+              <dt>典型收尾</dt><dd>不解决，只呈现，留一点温度</dd>
+              <dt>风险点</dt><dd>分寸难把握，过界就变刻薄</dd>
+              <dt>适合场景</dt><dd>回家前、和父母通完电话后</dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8 FAQ -->
+      <section id="faq" aria-labelledby="faq-h">
+        <div class="block-head">
+          <div>
+            <h2 id="faq-h">常见问题</h2>
+            <p>关于类型、时长与入门选择的六个真实疑问</p>
+          </div>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>第一次看吐槽类内容，从哪种类型开始比较好？</summary>
+            <p>建议从三到五分钟的短视频入手，比如《外卖备注：多放香菜谢谢》这类结构简单、情绪温和的条目。先确认自己能接受这种表达方式，再去看结构更复杂的舞台专场。</p>
+          </details>
+          <details>
+            <summary>舞台专场一般多久更新一次？</summary>
+            <p>常规专场大约每月一到两场，特别企划（如年度盘点）集中在年末。完整音频通常在演出后一周内上架，短视频切片会提前两三天放出。</p>
+          </details>
+          <details>
+            <summary>职场吐槽和家庭吐槽，评判标准有什么不同？</summary>
+            <p>职场类看“翻译是否准确”，也就是有没有把一句漂亮话拆到它真实的含义；家庭类看“分寸”，能不能在指出问题的同时不伤害关系。前者重逻辑，后者重共情。</p>
+          </details>
+          <details>
+            <summary>评论区热评和舞台段子，哪个更值得看？</summary>
+            <p>两者不能互相替代。舞台段子经过打磨，完成度高；热评胜在即时和野生，常有意外角度。时间充裕看专场，时间碎片就刷评论，各取所需。</p>
+          </details>
+          <details>
+            <summary>为什么有些段子看文字很好笑，看视频就一般？</summary>
+            <p>因为节奏和表演占了很大比重。文字版你能自己控制停顿，视频版的停顿由表演者决定，一旦节奏不对，笑点就会漏掉。遇到这种情况，可以换一个版本再看。</p>
+          </details>
+          <details>
+            <summary>投稿的段子会被怎么处理？</summary>
+            <p>编辑会先判断是否具体、是否有明确指向，再决定是否进入「民间段子」档案。被采用的投稿会保留原作者署名，改编成舞台版本时会提前沟通。</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- 9 用户评论 -->
+      <section id="comments" aria-labelledby="comments-h">
+        <div class="block-head">
+          <div>
+            <h2 id="comments-h">观众怎么说</h2>
+            <p>16 条来自不同观众的即时反馈</p>
+          </div>
+        </div>
+        <div class="comments">
+          <div class="cmt"><div class="who"><span class="avatar" style="background:#ffc93c">林</span><b>林间有风</b><span>2小时前</span></div><p>《电梯社交》那段真的绝，三层楼拍出了三集的量，我看完立刻想起上周和总监同乘的尴尬。</p></div>
+          <div class="cmt"><div class="who"><span class="avatar" style="background:#4fd1c5">周</span><b>周三不加班</b><span>3小时前</span></div><p>老板语录那句“公司就是你的家”我听了三遍，每遍都在心里补一句“那我交房租吗”。</p></div>
+          <div class="cmt"><div class="who"><span class="avatar" style="background:#ff8a3c">陈</span><b>陈小满</b><span>4小时前</span></div><p>相亲那期节奏太快了，三十秒三个翻转，我暂停了两次才跟上。不过确实好笑。</p></div>
+          <div class="cmt"><div class="who"><span class="avatar" style="background:#a78bfa">阿</span><b>阿May的猫</b><span>5小时前</span></div><p>租房中介话术那段我建议做成壁纸，看房的时候直接对照，能省不少事。</p></div>
+          <div class="cmt"><div class="who"><span class="avatar" style="background:#f472b6">小</span><b>小满不圆</b><span>6小时前</span></div><p>家庭群那期看完有点想哭，笑点其实不算密，但最后一句话很戳。给爸妈打了电话。</p></div>
+          <div class="cmt"><div class="who"><span class="avatar" style="background:#60a5fa">老</span><b>老张看戏</b><span>7小时前</span></div><p>作为看了十几年脱口秀的人，我觉得《地铁通勤篇》的结构很扎实，铺垫够长，翻转也立得住。</p></div>
+          <div class="cmt"><div class="who"><span class="avatar" style="background:#34d399">南</span><b>南方有雨</b><span>8小时前</span></div><p>健身房那期一般般吧，梗有点旧了，教练推销这个点被讲太多次了。期待第二层。</p></div>
+          <div class="cmt"><div class="who"><span class="avatar" style="background:#fbbf24">一</span><b>一只咸鱼</b><span>9小时前</span></div><p>年会节目那段我全程脚趾抠地，因为真的太像我们公司了，连音响故障都一模一样。</p></div>
+          <div class="cmt"><div class="who"><span class="avatar" style="background:#f87171">木</span><b>木木夕</b><span>10小时前</span></div><p>快递驿站那个取件码人生的文字游戏我很喜欢，属于越品越有意思的类型。</p></div>
+          <div class="cmt"><div class="who"><span class="avatar" style="background:#818cf8">七</span><b>七号选手</b><span>11小时前</span></div><p>家长会那期没有煽情，这点很克制。很多同类内容最后一定要升华一下，反而破坏了前面的铺垫。</p></div>
+          <div class="cmt"><div class="who"><span class="avatar" style="background:#2dd4bf">北</span><b>北纬三十度</b><span>12小时前</span></div><p>年度盘点今晚直播，我已经准备好投稿了，就写我们楼下那家永远在装修的奶茶店。</p></div>
+          <div class="cmt"><div class="who"><span class="avatar" style="background:#fb923c">吃</span><b>吃瓜不吐皮</b><span>13小时前</span></div><p>评论区比视频好看系列。外卖备注那条下面有人贴了自己遇到的骑手留言，笑死。</p></div>
+          <div class="cmt"><div class="who"><span class="avatar" style="background:#c084fc">慢</span><b>慢半拍</b><span>14小时前</span></div><p>短视频看多了有点疲劳，最近更愿意听完整的专场，至少不用每三十秒被切一次注意力。</p></div>
+          <div class="cmt"><div class="who"><span class="avatar" style="background:#38bdf8">海</span><b>海边散步</b><span>15小时前</span></div><p>《外卖备注》那条属于笑完心里暖的类型，不刻薄，很难得。</p></div>
+          <div class="cmt"><div class="who"><span class="avatar" style="background:#facc15">大</span><b>大橘为重</b><span>16小时前</span></div><p>建议多出点家庭类的，职场类的最近有点多了，虽然我也爱看。</p></div>
+          <div class="cmt"><div class="who"><span class="avatar" style="background:#e879f9">夜</span><b>夜班司机</b><span>17小时前</span></div><p>开夜车的时候听专场音频，比听歌提神。希望多上架几期完整版。</p></div>
+        </div>
+      </section>
+
+      <!-- 10 相关资讯 -->
+      <section id="news" aria-labelledby="news-h">
+        <div class="block-head">
+          <div>
+            <h2 id="news-h">相关资讯</h2>
+            <p>专场、榜单与授权方面的具体动态</p>
+          </div>
+        </div>
+        <div class="news">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/tucaonews01/600/400" width="600" height="400" loading="lazy" alt="年度槽点大盘点直播现场">
+            <div class="news-body">
+              <time>2026-12-03</time>
+              <h3>「年度槽点大盘点 2026」今晚开播，新增现场改编环节</h3>
+              <p>十二个月各选一条公共槽点重讲，观众投稿将现场抽选改编，直播时长预计 60 分钟。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/tucaonews02/600/400" width="600" height="400" loading="lazy" alt="民间段子档案解封现场">
+            <div class="news-body">
+              <time>2026-12-02</time>
+              <h3>民间段子档案第 47 批解封，14 条投稿进入正式库</h3>
+              <p>本批投稿中职场类占 6 条，城市生活类 5 条，其中三条来自外卖与网约车从业者。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/tucaonews03/600/400" width="600" height="400" loading="lazy" alt="本周热播榜单截图">
+            <div class="news-body">
+              <time>2026-12-01</time>
+              <h3>本周热播榜：《电梯社交》反超《老板语录》登顶</h3>
+              <p>无台词表演类内容首次进入前三，业内人士认为是观众对高密度台词产生疲劳的信号。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/tucaonews04/600/400" width="600" height="400" loading="lazy" alt="二创授权说明配图">
+            <div class="news-body">
+              <time>2026-11-29</time>
+              <h3>《家长会实录》开放二创授权，已有六位创作者提交改编</h3>
+              <p>授权范围包括短视频改编与舞台重演，需保留原作者署名，商业用途另行沟通。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/tucaonews05/600/400" width="600" height="400" loading="lazy" alt="方言音轨录制现场">
+            <div class="news-body">
+              <time>2026-11-27</time>
+              <h3>《取件码人生》上线方言音轨，普通话版同步保留</h3>
+              <p>方言版由原作者亲自配音，部分文字游戏做了本地化调整，两条音轨可自由切换。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/tucaonews06/600/400" width="600" height="400" loading="lazy" alt="租房对照表更新页面">
+            <div class="news-body">
+              <time>2026-11-25</time>
+              <h3>《租房奇遇》附赠看房对照表更新至冬季版</h3>
+              <p>新增供暖、隔音与水电分摊三项检查条目，可保存为图片直接带去现场使用。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 11 相关推荐 -->
+      <section id="related" aria-labelledby="related-h">
+        <div class="block-head">
+          <div>
+            <h2 id="related-h">延伸方向</h2>
+            <p>比热门条目再走一步的具体方向词</p>
+          </div>
+        </div>
+        <div class="rel-tags">
+          <a href="#deep">脱口秀结构分析 <b>专题</b></a>
+          <a href="#picks">职场话术翻译 <b>系列</b></a>
+          <a href="#picks">代际沟通实录 <b>系列</b></a>
+          <a href="#comments">评论区语言学 <b>观察</b></a>
+          <a href="#guide">短视频节奏拆解 <b>方法</b></a>
+          <a href="#compare">家庭类分寸感 <b>讨论</b></a>
+          <a href="#news">专场幕后花絮 <b>记录</b></a>
+          <a href="#latest">民间投稿精选 <b>合集</b></a>
+        </div>
+      </section>
+
+      <!-- 12 时间线 -->
+      <section id="timeline" aria-labelledby="tl-h">
+        <div class="block-head">
+          <div>
+            <h2 id="tl-h">段子时间线</h2>
+            <p>近期几个代表性条目的上线节点</p>
+          </div>
+        </div>
+        <div class="timeline">
+          <div class="tl">
+            <time>12-03</time>
+            <h3>年度槽点大盘点 2026 直播</h3>
+            <p>十二个月公共槽点集中重讲，现场改编观众投稿。</p>
+          </div>
+          <div class="tl">
+            <time>12-02</time>
+            <h3>民间段子档案第 47 批解封</h3>
+            <p>14 条投稿进入正式库，职业分布比上一批更广。</p>
+          </div>
+          <div class="tl">
+            <time>11-30</time>
+            <h3>电梯社交：三层的沉默 上线</h3>
+            <p>无台词表演实验，成为本周讨论度最高的条目。</p>
+          </div>
+          <div class="tl">
+            <time>11-26</time>
+            <h3>老板语录：公司就是你的家 完整版</h3>
+            <p>专场音频上架，补齐了现场版删减的两段内容。</p>
+          </div>
+          <div class="tl">
+            <time>11-21</time>
+            <h3>相亲实录：他说他喜欢简单的女孩</h3>
+            <p>三十秒短视频发布，三天内播放量突破两百万。</p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- 右辅助栏 -->
+    <aside class="side-right">
+      <div class="panel">
+        <div class="panel-title">本周热榜</div>
+        <ol class="rank-list">
+          <li><span class="no">1</span><div><a href="#picks">年度槽点大盘点 2026</a><span>热度 9.9</span></div></li>
+          <li><span class="no">2</span><div><a href="#picks">老板语录：公司就是你的家</a><span>热度 9.8</span></div></li>
+          <li><span class="no">3</span><div><a href="#picks">地铁通勤篇</a><span>热度 9.6</span></div></li>
+          <li><span class="no">4</span><div><a href="#picks">电梯社交：三层的沉默</a><span>热度 9.3</span></div></li>
+          <li><span class="no">5</span><div><a href="#picks">相亲实录：简单女孩</a><span>热度 9.2</span></div></li>
+          <li><span class="no">6</span><div><a href="#picks">家庭群观察</a><span>热度 9.1</span></div></li>
+        </ol>
+      </div>
+      <div class="panel">
+        <div class="panel-title">今日最热评论</div>
+        <p style="font-size:13.5px;color:var(--text-2);line-height:1.7">
+          “他说他喜欢简单的女孩，简单到不用思考，不用表达，不用有意见。原来简单是这个意思。”
+        </p>
+        <p style="font-size:12px;color:var(--text-3);margin-top:9px">—— 来自《相亲实录》评论区 · 赞 1.2 万</p>
+      </div>
+      <div class="panel">
+        <div class="panel-title">编辑提示</div>
+        <p style="font-size:13px;color:var(--text-2);line-height:1.7">
+          想看长结构段子，优先选舞台片段分类；只想快速笑一下，短视频爆点更合适。两类内容在节奏上差异很大。
+        </p>
+      </div>
+    </aside>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="inner">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand" style="margin-bottom:4px">
+          <svg class="logo-mark" viewBox="0 0 48 48" role="img" aria-label="天天槽每天槽标志">
+            <rect x="2" y="2" width="44" height="44" rx="13" fill="#ff5a3c"/>
+            <path d="M13 17h22M13 24h14M13 31h18" stroke="#1a1006" stroke-width="3.2" stroke-linecap="round"/>
+            <circle cx="35" cy="24" r="4.4" fill="#1a1006"/>
+            <circle cx="35" cy="24" r="1.8" fill="#ffc93c"/>
+          </svg>
+          <span class="brand-text"><b>天天槽每天槽</b><span>每日吐槽社区</span></span>
+        </div>
+        <p>把生活里那些说不出口的憋屈，拆成段子讲出来。收录舞台片段、短视频爆点与民间投稿，按类型与犀利度归档。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容类型</h4>
+        <ul>
+          <li><a href="#picks">舞台专场片段</a></li>
+          <li><a href="#picks">短视频爆点</a></li>
+          <li><a href="#comments">评论区热评</a></li>
+          <li><a href="#latest">民间投稿档案</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>主题方向</h4>
+        <ul>
+          <li><a href="#cats">职场吐槽</a></li>
+          <li><a href="#cats">家庭关系</a></li>
+          <li><a href="#cats">城市生活</a></li>
+          <li><a href="#deep">类型解析</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>了解与参与</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">挑选指南</a></li>
+          <li><a href="#news">相关资讯</a></li>
+          <li><a href="#related">延伸方向</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="notice">
+      内容说明：站内条目名称、热度、评分与评论为示例数据，用于展示内容组织方式；专场直播与档案解封时间为页面参考时间 2026 年 12 月 3 日前后。图片使用占位图源，仅作版式示意。品牌身份与版权归属以运营方公示为准。
+    </div>
+
+    <div class="foot-bottom">
+      <span>© 2026 天天槽每天槽 · 中文吐槽内容社区</span>
+      <span>内容仅供娱乐与交流 · 请理性表达</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('q');
+  var btn = document.getElementById('qBtn');
+  var grid = document.getElementById('cardGrid');
+  var noResult = document.getElementById('noResult');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+
+  function doSearch(){
+    var kw = (input.value || '').trim().toLowerCase();
+    if(!kw){
+      cards.forEach(function(c){ c.classList.remove('hide'); });
+      noResult.classList.remove('show');
+      return;
+    }
+    var hit = 0;
+    cards.forEach(function(c){
+      var text = (c.getAttribute('data-name') + ' ' + c.textContent).toLowerCase();
+      var ok = text.indexOf(kw) > -1;
+      c.classList.toggle('hide', !ok);
+      if(ok) hit++;
+    });
+    noResult.classList.toggle('show', hit === 0);
+    document.getElementById('picks').scrollIntoView({behavior:'smooth', block:'start'});
+  }
+
+  btn.addEventListener('click', doSearch);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  input.addEventListener('input', function(){
+    if(!input.value.trim()){
+      cards.forEach(function(c){ c.classList.remove('hide'); });
+      noResult.classList.remove('show');
+    }
+  });
+})();
+</script>
+</body>
+                </html>
