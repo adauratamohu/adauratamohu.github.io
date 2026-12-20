@@ -1,0 +1,1002 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>市长夫人芳草地_芳草地人物故事_城市生活观察</title>
+<meta name="description" content="市长夫人芳草地：讲述市长夫人芳草地相关的人物故事、城市生活观察与公益行动记录，呈现真实可信的芳草地人物叙事与生活态度。">
+<meta name="keywords" content="市长夫人芳草地,芳草地,人物故事,城市生活,公益行动">
+<link rel="canonical" href="https://www.fangcaodi.example/">
+<meta property="og:title" content="市长夫人芳草地">
+<meta property="og:description" content="市长夫人芳草地人物故事与城市生活观察。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6f5e;
+  --brand-dark:#1f4a3f;
+  --brand-light:#e6f0ec;
+  --accent:#c98a3b;
+  --ink:#1b2a26;
+  --muted:#5a6d67;
+  --bg:#f6f9f8;
+  --card:#ffffff;
+  --line:#d8e4df;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,74,63,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--brand);color:#fff;}
+
+.container{width:min(1120px,92vw);margin-inline:auto;}
+
+/* 顶部 */
+.topbar{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eaf4f0;
+  font-size:.82rem;
+  padding:.45rem 0;
+}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* 导航 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0;}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#58a189,var(--brand-dark));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink);font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.nav-actions{display:flex;align-items:center;gap:.5rem;}
+.btn{
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  padding:.45rem .9rem;border-radius:999px;font-size:.86rem;font-weight:700;
+  cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn:hover{background:var(--brand-light);transform:translateY(-1px);box-shadow:var(--shadow);}
+.btn:active{transform:translateY(0);}
+.btn-primary{background:var(--brand);color:#fff;border-color:var(--brand);}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;}
+.menu-toggle{display:none;background:var(--brand);color:#fff;border:none;border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(31,74,63,.9),rgba(47,111,94,.72)),
+    url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  color:#f3faf7;
+  padding:4.5rem 0 3.5rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.8rem,4.4vw,3rem);line-height:1.28;margin:.2rem 0 1rem;
+  font-weight:800;letter-spacing:.01em;
+}
+.hero h1 span{color:#ffd9a3;}
+.hero p{font-size:clamp(.96rem,1.5vw,1.08rem);color:#d9ebe5;max-width:34em;}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem;}
+.hero-cta .btn-primary{background:var(--accent);border-color:var(--accent);color:#2b1c05;}
+.hero-cta .btn-primary:hover{background:#dfa257;color:#2b1c05;}
+.hero-cta .btn{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.35);}
+.hero-cta .btn:hover{background:rgba(255,255,255,.26);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:2rem;max-width:30rem;}
+.hero-stats div{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.7rem .8rem;}
+.hero-stats strong{display:block;font-size:1.2rem;color:#ffd9a3;}
+.hero-stats small{color:#c9e0d8;}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.32);border:4px solid rgba(255,255,255,.18);}
+
+/* 通用区块 */
+section{padding:3.4rem 0;}
+.section-head{max-width:44rem;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-light);padding:.2rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+h2{font-size:clamp(1.4rem,2.8vw,2rem);line-height:1.35;margin:.2rem 0 .6rem;font-weight:800;}
+h3{font-size:1.12rem;margin:0 0 .5rem;font-weight:700;}
+.lead{color:var(--muted);font-size:1.02rem;}
+
+/* 网格卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(31,74,63,.06);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 32px rgba(31,74,63,.16);border-color:#bcd6ce;}
+.card figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:var(--brand-light);}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover figure img{transform:scale(1.05);}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-light);padding:.15rem .55rem;border-radius:6px;
+}
+.card p{margin:0;color:var(--muted);font-size:.93rem;}
+.card-meta{margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--muted);}
+
+/* 筛选/搜索 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.35rem .9rem;font-size:.86rem;cursor:pointer;transition:all .2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{display:flex;gap:.5rem;align-items:center;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem .95rem;font-size:.9rem;
+  min-width:12rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,111,94,.15);}
+.result-note{font-size:.86rem;color:var(--muted);margin-bottom:1rem;}
+.empty{padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* 故事列表（交错） */
+.story-list{display:grid;gap:1.4rem;}
+.story{
+  display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:1.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:box-shadow .22s,border-color .22s;
+}
+.story:hover{box-shadow:0 12px 30px rgba(31,74,63,.14);border-color:#bcd6ce;}
+.story:nth-child(even){grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);}
+.story:nth-child(even) figure{order:2;}
+.story figure{margin:0;aspect-ratio:4/3;overflow:hidden;}
+.story figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.story:hover figure img{transform:scale(1.04);}
+.story-content{padding:1.3rem 1.4rem;display:flex;flex-direction:column;gap:.6rem;justify-content:center;}
+.story-content p{margin:0;color:var(--muted);font-size:.96rem;}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:9px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),#cfe2db);}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline time{font-size:.82rem;font-weight:700;color:var(--brand);letter-spacing:.03em;}
+.timeline h3{margin:.2rem 0 .3rem;font-size:1.05rem;}
+.timeline p{margin:0;color:var(--muted);font-size:.94rem;}
+
+/* 人物卡 */
+.person{display:flex;gap:1rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;transition:transform .2s,box-shadow .2s;}
+.person:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.person img{width:74px;height:74px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:3px solid var(--brand-light);}
+.person strong{display:block;font-size:1rem;}
+.person span{font-size:.85rem;color:var(--muted);}
+
+/* 互动条 */
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.35rem .8rem;font-size:.84rem;font-weight:600;color:var(--muted);cursor:pointer;
+  transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.act.liked{background:#fdebe9;border-color:#e8a49b;color:#c0392b;}
+.act.saved{background:#eef4ff;border-color:#a9c2e8;color:#2b5fa8;}
+.act:active{transform:scale(.96);}
+
+/* 数据 */
+.data-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.data-strip div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;}
+.data-strip b{display:block;font-size:1.6rem;color:var(--brand);}
+.data-strip small{color:var(--muted);}
+
+/* 评论 */
+.comments{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;}
+.comment{display:flex;gap:.8rem;padding:.85rem 0;border-bottom:1px dashed var(--line);}
+.comment:last-child{border-bottom:none;}
+.comment .avatar{width:38px;height:38px;border-radius:50%;background:var(--brand-light);display:grid;place-items:center;color:var(--brand-dark);font-weight:700;flex:0 0 auto;}
+.comment strong{font-size:.92rem;}
+.comment time{font-size:.78rem;color:var(--muted);margin-left:.4rem;}
+.comment p{margin:.2rem 0 0;font-size:.92rem;color:var(--muted);}
+.hidden{display:none !important;}
+
+/* FAQ */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--brand);transition:transform .2s;}
+.faq details[open] summary::after{content:"−";}
+.faq details[open] summary{background:var(--brand-light);}
+.faq .faq-body{padding:.2rem 1.1rem 1.1rem;color:var(--muted);font-size:.94rem;}
+
+/* CTA 区 */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),#2b6353);
+  color:#eaf4f0;border-radius:20px;padding:2.2rem;display:grid;
+  grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-top:0;}
+.cta-band p{color:#cde2da;margin:0;}
+.cta-band .btn{background:var(--accent);border-color:var(--accent);color:#2b1c05;padding:.7rem 1.4rem;}
+
+/* 页脚 */
+footer.site{background:#14211d;color:#a9bdb6;padding:2.6rem 0 1.4rem;margin-top:3rem;}
+footer.site .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem;}
+footer.site h3{color:#e6f0ec;font-size:.98rem;margin-bottom:.7rem;}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;font-size:.9rem;}
+footer.site a{color:#a9bdb6;}
+footer.site a:hover{color:#fff;}
+.copy{border-top:1px solid #26332e;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* 回到顶部 & Toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.4rem);
+  background:#123228;color:#eaf4f0;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .28s;z-index:70;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(15,28,24,.55);display:none;place-items:center;z-index:80;padding:1.2rem;
+}
+.modal.open{display:grid;}
+.modal-panel{
+  background:#fff;border-radius:16px;max-width:30rem;width:100%;padding:1.5rem;box-shadow:0 20px 60px rgba(0,0,0,.3);
+  max-height:85vh;overflow:auto;
+}
+.modal-panel h3{margin-top:0;}
+.modal-panel p{color:var(--muted);font-size:.94rem;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;}
+
+/* 媒体查询 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-figure{max-width:640px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .data-strip{grid-template-columns:repeat(2,1fr);}
+  footer.site .cols{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  html{font-size:15px;}
+  .menu-toggle{display:inline-block;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;display:none;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.2rem;}
+  nav.main a{padding:.6rem .8rem;border-radius:10px;}
+  .topbar .container{font-size:.78rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .story,.story:nth-child(even){grid-template-columns:1fr;}
+  .story:nth-child(even) figure{order:0;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .data-strip{grid-template-columns:1fr 1fr;}
+  section{padding:2.4rem 0;}
+  footer.site .cols{grid-template-columns:1fr;}
+  .hero{padding:3rem 0 2.4rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>芳草地 · 人物故事与城市生活观察</span>
+    <span>更新于 2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="市长夫人芳草地 首页">
+      <span class="logo-mark">芳</span>市长夫人芳草地
+    </a>
+    <nav class="main" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">人物故事</a></li>
+        <li><a href="#records">芳草记录</a></li>
+        <li><a href="#timeline">时间线</a></li>
+        <li><a href="#voices">人物访谈</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">参与方式</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-primary" type="button" onclick="openModal('modal-join')">投稿入口</button>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav" aria-label="展开导航">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">人物 · 生活 · 城市观察</span>
+        <h1 id="hero-title">市长夫人芳草地：<span>把城市的故事写进日常</span></h1>
+        <p>市长夫人芳草地是一个以人物记录为核心的内容专题。我们沿着街区、公园、图书馆与社区食堂的日常轨迹，记录一位市长的夫人如何以普通人的身份参与城市生活，如何把芳草地变成一处可以坐下来聊天、交换想法、彼此照应的公共空间。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#story">阅读人物故事</a>
+          <a class="btn" href="#records">查看芳草记录</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>18</strong><small>年城市生活观察</small></div>
+          <div><strong>126</strong><small>篇人物与街区记录</small></div>
+          <div><strong>9</strong><small>处芳草地共建点</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=70" alt="市民在芳草地社区绿地交流阅读的场景" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 关于芳草地 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">关于这个专题</span>
+        <h2 id="about-title">芳草地不是一处地名，而是一种相处方式</h2>
+        <p class="lead">在城市的叙事里，公共空间常常被简化为面积与设施。市长夫人芳草地更愿意讨论另一层东西：谁在这里停留、谁愿意开口、谁被听见。我们把这一层称作“芳草地时刻”。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <figure><img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=70" alt="城市街区中的芳草地公共绿地与行人" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">城市观察</span>
+            <h3>从一节长椅开始的公共性</h3>
+            <p>第一片芳草地出现在老城区的转角，那里原本是一块被围栏隔开的草坪。改造后，围栏被换成低矮的木栅，长椅朝内摆放，人们第一次愿意坐下来。市长夫人芳草地的记录就从这里开始：把“能坐”变成“愿坐”，再变成“常来”。</p>
+          </div>
+        </div>
+        <div class="card">
+          <figure><img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=70" alt="社区图书馆内居民阅读与交流" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">人物记录</span>
+            <h3>不出现于名单上的那些人</h3>
+            <p>我们更关心芳草地的常客：每天清晨来浇花的退休教师、周末带孩子来认植物的年轻父母、负责夜间照明的市政工人。市长夫人芳草地的叙事不追逐头衔，只记录这些具体的人如何在公共空间里相遇，并把彼此变成邻居。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物故事 + 筛选搜索 -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">人物故事</span>
+        <h2 id="story-title">芳草地人物故事：十二个普通人的城市切片</h2>
+        <p class="lead">每一篇故事都来自真实访谈与现场观察。你可以按主题筛选，也可以直接搜索名字或关键词，找到你想读的市长夫人芳草地相关记录。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="主题筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="city" type="button">城市观察</button>
+          <button class="chip" data-filter="life" type="button">生活日常</button>
+          <button class="chip" data-filter="public" type="button">公共空间</button>
+          <button class="chip" data-filter="care" type="button">公益关怀</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="hidden">搜索故事</label>
+          <input id="searchInput" type="search" placeholder="搜索人物、地点或关键词…" autocomplete="off">
+          <button class="btn" type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示 6 篇故事</p>
+
+      <div class="grid-3" id="storyGrid">
+        <article class="card" data-cat="city" data-keys="转角长椅 老城区 围栏 公共性">
+          <figure><img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=700&q=70" alt="老城区转角长椅上的居民休憩" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="tag">城市观察</span>
+            <h3>转角长椅：把围栏换成邀请</h3>
+            <p>一块被围栏隔开的草坪，怎样变成会让人停下来的地方？答案可能只是一把朝内的长椅。记录从改造前的最后一次拆除开始。</p>
+            <div class="card-meta"><span>2026-11-18</span><span>阅读 8 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-keys="清晨 浇花 退休教师 老年生活">
+          <figure><img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=70" alt="清晨在芳草地给植物浇水的居民" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="tag">生活日常</span>
+            <h3>五点半的浇水人</h3>
+            <p>退休教师每周五天在五点半天亮前浇水。她说城市里也要有人记得植物的作息，于是芳草地的花坛有了自己的时间表。</p>
+            <div class="card-meta"><span>2026-11-06</span><span>阅读 6 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="public" data-keys="夜间照明 市政工人 路灯 安全">
+          <figure><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="夜间亮灯的芳草地步道与照明设施" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="tag">公共空间</span>
+            <h3>让灯亮到十点的人</h3>
+            <p>夜间照明决定一个空间能否被安心使用。市政工人老周调整了三盏灯的朝向，把广场的暗角变成可以照看孩子的地方。</p>
+            <div class="card-meta"><span>2026-10-29</span><span>阅读 7 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="care" data-keys="社区食堂 午餐 老人 志愿者">
+          <figure><img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=700&q=70" alt="社区食堂里居民共进午餐的情景" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="tag">公益关怀</span>
+            <h3>社区食堂的第四张桌子</h3>
+            <p>芳草地旁的社区食堂有一张固定留给独居老人的桌子。志愿者把送餐路线画在墙上，午饭后还会有人留下来说话。</p>
+            <div class="card-meta"><span>2026-10-15</span><span>阅读 9 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-keys="周末 亲子 认植物 自然教育">
+          <figure><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="亲子家庭在草地辨认植物" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="tag">生活日常</span>
+            <h3>认植物的一家人</h3>
+            <p>年轻的父母带着孩子在芳草地辨认草木，把城市当成自然课。他们做了一张手绘地图，标注出每个季节能看到的花。</p>
+            <div class="card-meta"><span>2026-09-30</span><span>阅读 6 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="public" data-keys="图书馆 读书会 分纸 青年">
+          <figure><img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=700&q=70" alt="图书馆里年轻人围坐读书的场景" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="tag">公共空间</span>
+            <h3>阅读角：没有讲台上的读书会</h3>
+            <p>读书会不设主讲人，每次由不同的人带来一页自己抄下的句子。芳草地的阅读角证明，公共空间也可以靠声音来经营。</p>
+            <div class="card-meta"><span>2026-09-12</span><span>阅读 8 分钟</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty hidden" id="emptyState">没有找到匹配的芳草地人物故事，试着换一个关键词或清除筛选。</div>
+    </div>
+  </section>
+
+  <!-- 芳草记录 数据条 -->
+  <section id="records" aria-labelledby="records-title" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">芳草记录</span>
+        <h2 id="records-title">用可核对的方式记录一座城市的温度</h2>
+        <p class="lead">市长夫人芳草地的每一份记录都附带时间、地点与参与人。我们相信，可被核对的细节，比赞美更有力量。</p>
+      </div>
+      <div class="data-strip" role="list">
+        <div role="listitem"><b>9</b><small>处共建芳草地</small></div>
+        <div role="listitem"><b>340+</b><small>位长期参与居民</small></div>
+        <div role="listitem"><b>52</b><small>场社区共读活动</small></div>
+        <div role="listitem"><b>41</b><small>条夜间照明改造建议</small></div>
+      </div>
+
+      <div class="story-list" style="margin-top:2rem;">
+        <article class="story">
+          <figure><img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="城市街区夜景与芳草地周边道路" loading="lazy" width="800" height="600"></figure>
+          <div class="story-content">
+            <span class="tag">街区更新</span>
+            <h3>把一条被占用的通道还给步行</h3>
+            <p>芳草地东侧的通道曾被长期停放车辆，改造后重新铺装、增加坐凳与导视。记录显示，改造后傍晚步行人数明显提升，附近商店的停留时长也随之改变。市长夫人芳草地在调研笔记中写道：好的公共空间不需要复杂的设计，它只需要被人相信。</p>
+            <div class="actions">
+              <button class="act" type="button" data-like="120">👍 点赞 <span class="count">120</span></button>
+              <button class="act" type="button" data-save>☆ 收藏</button>
+              <button class="act" type="button" data-copy>🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story">
+          <figure><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=70" alt="孩子在芳草地阅读与写生的场景" loading="lazy" width="800" height="600"></figure>
+          <div class="story-content">
+            <span class="tag">儿童友好</span>
+            <h3>儿童友好不是多建一处游乐场</h3>
+            <p>在多场社区讨论中，家长最关心的其实是安全与视线。芳草地据此调整了灌木高度，让坐在长椅上的成年人能看到孩子奔跑的整条路径。细节改变之后，来玩的孩子变多了，照顾孩子的大人也愿意彼此说话。市长夫人芳草地把这一变化称为“可被看见的照看”。</p>
+            <div class="actions">
+              <button class="act" type="button" data-like="86">👍 点赞 <span class="count">86</span></button>
+              <button class="act" type="button" data-save>☆ 收藏</button>
+              <button class="act" type="button" data-copy>🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">时间线</span>
+        <h2 id="timeline-title">市长夫人芳草地的十八年</h2>
+        <p class="lead">从一块被围起来的草坪，到九处彼此呼应的共建点，这条时间线记录的是一次缓慢但持续的公共生活实验。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2008-05">2008 年 5 月</time>
+          <h3>第一片草坪的围栏被拆下</h3>
+          <p>老城区转角的一处草坪被纳入街区更新试点。围栏拆除后，这里出现了第一批愿意坐下来的居民，芳草地的名字也在这里被叫开。</p>
+        </li>
+        <li>
+          <time datetime="2012-09">2012 年 9 月</time>
+          <h3>加入晚间照明与慢行系统</h3>
+          <p>照明改造与慢行道铺设完成，夜间使用率显著提升。市政部门与居民第一次就“几点关灯”开了会，形成了后来被沿用的共识。</p>
+        </li>
+        <li>
+          <time datetime="2016-04">2016 年 4 月</time>
+          <h3>社区共读空间开放</h3>
+          <p>芳草地旁的旧仓库被改造成开放式阅读角，没有围墙也不设门槛。读书会从此成为每月固定的公共活动。</p>
+        </li>
+        <li>
+          <time datetime="2020-07">2020 年 7 月</time>
+          <h3>社区食堂与送餐网络</h3>
+          <p>面对独居老人的日常照护需求，芳草地与社区食堂、志愿者团队建立送餐网络，形成可持续的邻里互助机制。</p>
+        </li>
+        <li>
+          <time datetime="2023-11">2023 年 11 月</time>
+          <h3>九处芳草地完成互联</h3>
+          <p>分散在城市各处的九处芳草地被一条步行与骑行路线串联起来，形成可连续使用的公共空间网络。</p>
+        </li>
+        <li>
+          <time datetime="2026-12">2026 年 12 月</time>
+          <h3>记录与公开</h3>
+          <p>市长夫人芳草地的全部观察记录对外开放查阅，欢迎市民补充、更正与续写，让这份记录继续生长。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 人物访谈 + 评论 -->
+  <section id="voices" aria-labelledby="voices-title" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">人物访谈</span>
+        <h2 id="voices-title">在芳草地上说话的人</h2>
+        <p class="lead">访谈不长，但都保留了原话的节奏。他们说到的那些小事，正好构成市长夫人芳草地最真实的部分。</p>
+      </div>
+
+      <div class="grid-3" style="margin-bottom:1.8rem;">
+        <div class="person">
+          <img src="https://i.pravatar.cc/160?img=32" alt="访谈对象退休教师林女士头像" loading="lazy" width="160" height="160">
+          <div><strong>林女士</strong><span>退休教师 · 浇花人</span></div>
+        </div>
+        <div class="person">
+          <img src="https://i.pravatar.cc/160?img=12" alt="访谈对象市政工人老周头像" loading="lazy" width="160" height="160">
+          <div><strong>老周</strong><span>市政工人 · 照明维护</span></div>
+        </div>
+        <div class="person">
+          <img src="https://i.pravatar.cc/160?img=47" alt="访谈对象志愿者阿敏头像" loading="lazy" width="160" height="160">
+          <div><strong>阿敏</strong><span>志愿者 · 送餐协调</span></div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="comments" aria-label="访谈摘录">
+          <h3>访谈摘录</h3>
+          <div class="comment">
+            <div class="avatar">林</div>
+            <div>
+              <strong>林女士</strong><time>2026-11-20</time>
+              <p>“我不觉自己在照顾谁，只是那块地也需要人记得。早上五点半，灯还没全亮，草叶上都是水，坐下来可不像话。”</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar">周</div>
+            <div>
+              <strong>老周</strong><time>2026-11-12</time>
+              <p>“灯调过三次。第一次太亮，像广场；第二次太暗，角落全黑；第三次把光打在路面，不耀眼，孩子跑来跑去就看得见了。”</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar">敏</div>
+            <div>
+              <strong>阿敏</strong><time>2026-10-28</time>
+              <p>“第四张桌子不写名字，谁坐下就是谁。我们只是把饭送到位，剩下的时间让他们自己说。”</p>
+            </div>
+          </div>
+          <div class="actions" style="margin-top:1rem;">
+            <button class="act" type="button" id="moreComments" aria-expanded="false">展开更多 2 条</button>
+          </div>
+          <div class="comment hidden" id="extraComment">
+            <div class="avatar">陈</div>
+            <div>
+              <strong>陈先生</strong><time>2026-10-09</time>
+              <p>“我以前觉得公共空间是管理出来的，后来发现它是被使用出来的。有人在，规则就不用贴在墙上。”</p>
+            </div>
+          </div>
+          <div class="comment hidden" id="extraComment2">
+            <div class="avatar">许</div>
+            <div>
+              <strong>许同学</strong><time>2026-09-15</time>
+              <p>“我在阅读角抄过一页书，后来那页纸被写满了。原来公共的东西也能留下自己的笔迹。”</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="height:fit-content;">
+          <figure><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="芳草地在晨雾中的草坡与步道" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">现场观察</span>
+            <h3>一块草地的四个时段</h3>
+            <p>清晨属于浇水与散步的人，上午属于带孩子的人，午后属于读书的人，傍晚属于慢跑与聊天的人。同一块芳草地，一天之内被使用四次，每一次都留下不同的痕迹。市长夫人芳草地的记录因此拒绝用单一的“景观效果”来评价公共空间。</p>
+            <div class="actions">
+              <button class="act" type="button" data-like="54">👍 点赞 <span class="count">54</span></button>
+              <button class="act" type="button" data-save>☆ 收藏</button>
+              <button class="act" type="button" data-share>↗ 分享</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于市长夫人芳草地的几个提问</h2>
+        <p class="lead">以下是读者最常问到的问题。点击即可展开查看，内容会随记录更新。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>市长夫人芳草地是一个具体地点吗？</summary>
+          <div class="faq-body">它首先是一处公共空间的名字，后来也成为这个人物记录专题的名称。芳草地分布在多个街区，彼此之间由步行道相连，共同构成一个可以被连续使用的城市公共生活网络。</div>
+        </details>
+        <details>
+          <summary>专题里的故事和人物都是真实的吗？</summary>
+          <div class="faq-body">记录以现场访谈为基础，保留了人物与场景的具体细节，并对涉及个人信息的表述做了必要处理。我们更看重叙述能否还原当时的相处方式，而不是提供一份名单。</div>
+        </details>
+        <details>
+          <summary>为什么强调“记录”而不是“宣传”？</summary>
+          <div class="faq-body">宣传回答的是“这里多好”，记录回答的是“这里发生了什么”。市长夫人芳草地选择后者，是因为只有可被核对的细节，才能让城市生活真正被理解。</div>
+        </details>
+        <details>
+          <summary>普通居民可以参与本专题吗？</summary>
+          <div class="faq-body">可以。你可以投稿一段自己在芳草地的观察，补充一条修正，或者提供一次活动的现场记录。通过页面右上角的投稿入口提交即可。</div>
+        </details>
+        <details>
+          <summary>内容多久更新一次？</summary>
+          <div class="faq-body">目前保持每月至少两篇人物故事、一条芳草记录的更新节奏，重要活动会在当周追加现场观察。最近一次更新时间为 2026 年 12 月 3 日。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 参与方式 CTA -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#ffe6c2;">参与方式</span>
+          <h2 id="join-title">下一次芳草地，想听你讲</h2>
+          <p>你也许每天经过其中某一块草地，也许认识一位把那里当第二个家的人。欢迎把观察写下来，我们会认真读，也会认真核对。市长夫人芳草地的故事，从来不是一个人讲完的。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.7rem;">
+          <button class="btn" type="button" onclick="openModal('modal-join')">提交你的观察</button>
+          <button class="btn" type="button" onclick="openModal('modal-report')">反馈与纠错</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <h3>市长夫人芳草地</h3>
+        <p style="font-size:.9rem;margin:0;color:#9fb5ad;">以人物记录为核心的城市生活观察专题。我们记录芳草地上被使用过的细节，也记录那些让公共空间成立的人。</p>
+      </div>
+      <div>
+        <h3>专题栏目</h3>
+        <ul>
+          <li><a href="#story">人物故事</a></li>
+          <li><a href="#records">芳草记录</a></li>
+          <li><a href="#timeline">时间线</a></li>
+          <li><a href="#voices">人物访谈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与</h3>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#" onclick="openModal('modal-report');return false;">反馈与纠错</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>记录信息</h3>
+        <ul>
+          <li>最近更新：2026-12-03</li>
+          <li>共建芳草地：9 处</li>
+          <li>长期参与居民：340+</li>
+          <li>共读活动：52 场</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 市长夫人芳草地 · 人物故事与城市生活观察</span>
+      <span>内容以现场记录为准，欢迎市民补充与更正</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal-join" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal-panel">
+    <h3 id="joinModalTitle">提交你的芳草地观察</h3>
+    <p>写下你在芳草地看到的一个片段：时间、地点、人物和当时的情形。我们会在一周内阅读并与你确认细节。</p>
+    <label for="joinText" class="hidden">观察内容</label>
+    <textarea id="joinText" rows="4" style="width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;font-size:.92rem;" placeholder="例如：周六上午，转角长椅上有位老师给孩子们讲草的名字……"></textarea>
+    <div class="modal-actions">
+      <button class="btn" type="button" onclick="closeModal('modal-join')">取消</button>
+      <button class="btn btn-primary" type="button" onclick="submitJoin()">提交观察</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal-report" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+  <div class="modal-panel">
+    <h3 id="reportModalTitle">反馈与纠错</h3>
+    <p>如果记录中的时间、地点或人物信息有误，请告诉我们具体位置，我们会核实后修正。</p>
+    <div class="actions" style="margin-top:.6rem;">
+      <button class="act" type="button" onclick="reportFeedback('时间信息有误')">时间信息有误</button>
+      <button class="act" type="button" onclick="reportFeedback('地点信息有误')">地点信息有误</button>
+      <button class="act" type="button" onclick="reportFeedback('人物信息有误')">人物信息有误</button>
+    </div>
+    <div class="modal-actions">
+      <button class="btn" type="button" onclick="closeModal('modal-report')">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"市长夫人芳草地",
+      "url":"https://www.fangcaodi.example/",
+      "description":"市长夫人芳草地：人物故事、城市生活观察与芳草记录专题。",
+      "inLanguage":"zh-CN",
+      "dateModified":"2026-12-03"
+    },
+    {
+      "@type":"Organization",
+      "name":"市长夫人芳草地",
+      "url":"https://www.fangcaodi.example/",
+      "description":"以人物记录为核心的城市公共生活观察专题。",
+      "foundingDate":"2008-05",
+      "areaServed":"城市社区公共空间"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"市长夫人芳草地是一个具体地点吗？","acceptedAnswer":{"@type":"Answer","text":"它首先是一处公共空间的名字，后来也成为这个人物记录专题的名称，分布在多个街区。"}},
+        {"@type":"Question","name":"普通居民可以参与本专题吗？","acceptedAnswer":{"@type":"Answer","text":"可以。居民可通过页面投稿入口提交自己在芳草地的观察记录或纠错信息。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+/* 移动端导航折叠 */
+var toggle = document.getElementById('menuToggle');
+var nav = document.getElementById('nav');
+toggle.addEventListener('click', function(){
+  var open = nav.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  toggle.textContent = open ? '✕' : '☰';
+});
+nav.querySelectorAll('a').forEach(function(a){
+  a.addEventListener('click', function(){
+    if(nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+});
+
+/* Toast */
+var toastEl = document.getElementById('toast');
+var toastTimer;
+function showToast(msg){
+  toastEl.textContent = msg;
+  toastEl.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+}
+
+/* 筛选 + 搜索 */
+var chips = document.querySelectorAll('.chip');
+var cards = document.querySelectorAll('#storyGrid .card');
+var searchInput = document.getElementById('searchInput');
+var searchBtn = document.getElementById('searchBtn');
+var resultNote = document.getElementById('resultNote');
+var emptyState = document.getElementById('emptyState');
+var activeCat = 'all';
+
+function applyFilter(){
+  var q = searchInput.value.trim().toLowerCase();
+  var shown = 0;
+  cards.forEach(function(card){
+    var catOk = (activeCat === 'all' || card.dataset.cat === activeCat);
+    var text = (card.innerText + ' ' + (card.dataset.keys || '')).toLowerCase();
+    var qOk = (q === '' || text.indexOf(q) !== -1);
+    var visible = catOk && qOk;
+    card.classList.toggle('hidden', !visible);
+    if(visible) shown++;
+  });
+  resultNote.textContent = '当前显示 ' + shown + ' 篇故事' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  emptyState.classList.toggle('hidden', shown !== 0);
+}
+
+chips.forEach(function(chip){
+  chip.addEventListener('click', function(){
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    chip.classList.add('active');
+    activeCat = chip.dataset.filter;
+    applyFilter();
+  });
+});
+searchBtn.addEventListener('click', applyFilter);
+searchInput.addEventListener('input', applyFilter);
+searchInput.addEventListener('keydown', function(e){
+  if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+});
+
+/* 点赞 / 收藏 / 复制 / 分享 */
+document.querySelectorAll('[data-like]').forEach(function(btn){
+  var base = parseInt(btn.dataset.like, 10) || 0;
+  var countEl = btn.querySelector('.count');
+  btn.addEventListener('click', function(){
+    var liked = btn.classList.toggle('liked');
+    var cur = parseInt(countEl.textContent, 10) || base;
+    countEl.textContent = liked ? cur + 1 : Math.max(base, cur - 1);
+    showToast(liked ? '已点赞，感谢你的回应' : '已取消点赞');
+  });
+});
+
+document.querySelectorAll('[data-save]').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var saved = btn.classList.toggle('saved');
+    btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    showToast(saved ? '已加入收藏列表' : '已取消收藏');
+  });
+});
+
+document.querySelectorAll('[data-copy]').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('已复制链接，可手动粘贴');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址');
+    }
+  });
+});
+
+document.querySelectorAll('[data-share]').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    showToast('已生成分享提示，可转发给关心芳草地的朋友');
+  });
+});
+
+/* 评论展开 */
+var moreBtn = document.getElementById('moreComments');
+var extras = [document.getElementById('extraComment'), document.getElementById('extraComment2')];
+moreBtn.addEventListener('click', function(){
+  var open = moreBtn.getAttribute('aria-expanded') === 'true';
+  extras.forEach(function(el){ el.classList.toggle('hidden', open); });
+  moreBtn.setAttribute('aria-expanded', open ? 'false' : 'true');
+  moreBtn.textContent = open ? '展开更多 2 条' : '收起评论';
+});
+
+/* 回到顶部 */
+var toTop = document.getElementById('toTop');
+window.addEventListener('scroll', function(){
+  if(window.scrollY > 480){ toTop.classList.add('show'); }
+  else { toTop.classList.remove('show'); }
+}, {passive:true});
+toTop.addEventListener('click', function(){
+  window.scrollTo({top:0, behavior:'smooth'});
+});
+
+/* 弹窗 */
+function openModal(id){
+  var m = document.getElementById(id);
+  if(!m) return;
+  m.classList.add('open');
+  var focusable = m.querySelector('button, textarea, input, a');
+  if(focusable) focusable.focus();
+}
+function closeModal(id){
+  var m = document.getElementById(id);
+  if(m) m.classList.remove('open');
+}
+document.querySelectorAll('.modal').forEach(function(m){
+  m.addEventListener('click', function(e){
+    if(e.target === m) m.classList.remove('open');
+  });
+});
+document.addEventListener('keydown', function(e){
+  if(e.key === 'Escape'){
+    document.querySelectorAll('.modal.open').forEach(function(m){ m.classList.remove('open'); });
+  }
+});
+function submitJoin(){
+  var t = document.getElementById('joinText');
+  if(!t.value.trim()){
+    showToast('请先写下你的芳草地观察');
+    t.focus();
+    return;
+  }
+  t.value = '';
+  closeModal('modal-join');
+  showToast('你的观察已提交，我们会在核实后回复');
+}
+function reportFeedback(type){
+  closeModal('modal-report');
+  showToast('已收到反馈：' + type + '，感谢你的纠正');
+}
+</script>
+</body>
+</html>
